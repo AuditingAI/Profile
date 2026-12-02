@@ -221,6 +221,7 @@ HTML_OUTPUTS: dict[str, str] = {
     "jpm-ccor-genai-oprisk-vp-210800488.html": "Yasir_Malik_Resume_JPM_CCOR_GenAI_OpRisk_VP_210800488.pdf",
     "jpm-ccb-tech-risk-controls-lead-210805523.html": "Yasir_Malik_Resume_JPM_CCB_TechRiskControls_Lead_210805523.pdf",
     "usaa-ai-risk-mgmt-governance-director-R0122507.html": "Yasir_Malik_Resume_USAA_AIRiskGovernance_Director_R0122507.pdf",
+    "un-chief-data-digital-innovation-p5-286069.html": "Yasir_Malik_Resume_UN_Chief_Data_Digital_Innovation_P5_286069.pdf",
     "jpm-country-risk-bm-vp-210800753.html": "Yasir_Malik_Resume_JPM_CountryRisk_BM_VP_210800753.pdf",
     "jpm-cb-finance-vp-210783713.html": "Yasir_Malik_Resume_JPM_CB_Finance_VP_210783713.pdf",
     "jpm-kinexys-compliance-vp-210788038.html": "Yasir_Malik_Resume_JPM_Kinexys_Compliance_VP_210788038.pdf",
