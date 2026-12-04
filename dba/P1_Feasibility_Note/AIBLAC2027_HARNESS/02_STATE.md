@@ -1,4 +1,4 @@
-# State · AIB-LAC 2027, ID 69 · updated 20 Nov 2026
+# State · AIB-LAC 2027, ID 69 · updated 3 Dec 2026
 
 ## Done
 - 29 Sep 2026: submitted, blinded, Interactive session, Track 1.
@@ -14,6 +14,14 @@
   Across Countries." Decisions due 30 Nov. Acknowledgement email with a submission number should arrive within
   24 hours; if not, write to the program chair (amal@furb.br). Dr. Rey asked for a supporting letter (ISACA and
   consortium) the same evening.
+
+- By 1 Dec 2026: **Doctoral Consortium application not selected.** The reasons given were that the proposal had no
+  academic references, no nomination letter and no CV. **The interactive-session paper (ID 69) is unaffected**; the
+  acceptance was reconfirmed by the consortium organisers on 1 Dec. For a future consortium application: include a
+  reference list, a nomination letter from a faculty member and a CV. The supporting letter requested from Dr. Rey
+  on 20 Nov is no longer needed for the consortium.
+- Prof. Newburry's meeting for FIU's accepted authors was offered in two sessions: Thu 3 Dec 6:00 PM (overlapped the
+  start of MAN 7275) and Fri 4 Dec 12:30 PM.
 
 ## Not done yet
 | # | Item | Owner | Status |
@@ -36,4 +44,4 @@
 - At least one author must register for an accepted paper to appear (same source).
 
 ## The one next action
-Doctoral Consortium submitted 20 Nov; watch for the acknowledgement email and the 30 Nov decision. Reviews are in (20 Nov); the revision starts after coursework ends on 10 Dec.
+Consortium closed (not selected). At Prof. Newburry's session, ask about the revision plan, FIU travel funding (item 4) and registration (item 3). Reviews are in (20 Nov); the revision starts after coursework ends on 10 Dec.

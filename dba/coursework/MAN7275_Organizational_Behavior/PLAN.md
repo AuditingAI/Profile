@@ -12,9 +12,16 @@
 | 4 | Thu 5 Nov | Zoom | Leadership | post |
 | 5 | **Sat 14 Nov**, MANGO 220 | Residency | Justice and fairness; research-paper consultations | **Discussion leader: Sherf, Venkataramani & Gajendran (2019), AMJ 62(2): 469-502 (the professor's paper). Slides by 11:59 PM Fri 13 Nov.** Also bring **2–3 slides for research-topic approval** (question, model with X, mediator, outcome, moderator, and theory); at least half the residency is for topic feedback (announced 5 Nov) |
 | 6 | Thu 19 Nov | Zoom | Diversity | post |
-| 7 | Thu 3 Dec | Zoom | Groups and teams | post; proposal draft due **Sun 6 Dec** |
-| 8 | Thu 10 Dec | Zoom | Proposal presentations (~10 min) | final proposal due **Sat 12 Dec 11:59 PM** |
+| 7 | Thu 3 Dec | Zoom | Groups and teams. **Held** (6:30 PM; ended about 8:30 PM) | post; proposal first draft due **Sun 6 Dec, 11:59 PM** (ungraded) |
+| 8 | Thu 10 Dec | Zoom | Remaining proposal presentations (~10 min each; may run over) | final proposal due **Sun 13 Dec 11:59 PM** per the Canvas deadline recorded on 22 Nov (the syllabus line first copied here said Sat 12 Dec; confirm on Canvas) |
 **19 Nov (Week 6, from the class recording, which stops at about 8 PM):** the four Diversity readings matched the 2025 list; Alex presented Harrison et al. (2002). No new dates or assignments announced in the recorded part.
+**3 Dec (Week 7, from the class recording, 6:41 to 8:30 PM, through the close of class):** the start was delayed a
+few minutes. Marks et al. (2001) and Austin (2003) matched the 2025 list; a classmate led the Austin discussion.
+**Proposal presentations began tonight** (two given, about 10 minutes each); the rest are on **Thu 10 Dec**, and
+that class may run over. Dr. Gajendran said his comments on a presented model are long-term feedback (for a
+dissertation or publication) and are not changes he expects in the class proposal. **First draft, due Sun 6 Dec
+at night: ungraded, and it need not be complete, referenced or formatted; he wants to see that a draft exists.**
+The SPOT (Student Perception of Teaching) survey for this course is open.
 No class Thu 12 Nov or Thu 26 Nov. Zoom: https://fiu.zoom.us/j/86295207747 (passcode in the calendar invite).
 Discussion posts: syllabus says "by 8 AM of the day of class (Wednesdays/Saturdays)"; calendar reminders set for
 Wednesdays until clarified. Proposal: 9–11 pages, approval needed; no early idea submission in 2026.
