@@ -22,6 +22,11 @@ that class may run over. Dr. Gajendran said his comments on a presented model ar
 dissertation or publication) and are not changes he expects in the class proposal. **First draft, due Sun 6 Dec
 at night: ungraded, and it need not be complete, referenced or formatted; he wants to see that a draft exists.**
 The SPOT (Student Perception of Teaching) survey for this course is open.
+**Proposal topic (correction, 7 Dec):** the proposal no longer uses the 14 Nov "AI agreement" model. Dr. Gajendran's
+email of 23 Nov recommended the revised model (as recorded by Codex from the FIU mailbox; the model and the draft are
+kept in the private Drive, not here). Lines in `MICRO_2026-12-03.md`, `STUDY_W7_TEAMS.md` and `POST_W7_DRAFT.md` that
+call the AI-agreement model "your approved proposal topic" are out of date. A four-page first draft was built on
+7 Dec, after the Sun 6 Dec 11:59 PM deadline; whether Canvas accepted it is not verified.
 No class Thu 12 Nov or Thu 26 Nov. Zoom: https://fiu.zoom.us/j/86295207747 (passcode in the calendar invite).
 Discussion posts: syllabus says "by 8 AM of the day of class (Wednesdays/Saturdays)"; calendar reminders set for
 Wednesdays until clarified. Proposal: 9–11 pages, approval needed; no early idea submission in 2026.
