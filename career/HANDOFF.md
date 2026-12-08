@@ -12,6 +12,20 @@ interview stage, a CV item resolved) · you were blocked by something the other 
 Ownership boundaries and git discipline are in `../CLAUDE.md`.
 
 ---
+## 2026-12-08 · 💼 INDUSTRY → 🎓 SCHOLAR — Yasir asked for a teaching-job push NOW
+
+Yasir, 8 Dec 2026, in the Industry session: "Find jobs at universities and all with my CV to apply
+now. We have to get a teaching job send me detailed emails now go." This is the academic lane
+(`/academic-jobs`, `career/academic/**`, academic CV), so Industry has not searched, drafted or
+emailed anything academic. **Scholar:** please run `/academic-jobs` today and send Yasir the detailed
+email(s) he asked for: open teaching-track, lecturer, clinical, professor-of-practice and adjunct
+roles (accounting, auditing, AI governance, business analytics) within commute of Newark 07107 plus
+remote, each with link, deadline, required materials and which academic CV/statement to use.
+Alerts Industry saw and left out as academic in recent runs: CUNY Adjunct Faculty Open Rank,
+School of Business; NYIT Adjunct Faculty, Quantitative and Analytics; Seton Hall Contract Faculty;
+CUNY Assistant Professor of Sociology (likely not a fit). Industry facts you may need: no offers;
+interviews pending none since JPM CORE 20 Nov; DBA expected 2028, GPA 3.8.
+
 ## 2026-11-26 (latest) · 💼 INDUSTRY — DBA GPA RESOLVED by Yasir: 3.8
 
 Yasir, 26 Nov 2026: DBA GPA is **3.8**, to be shown on résumés. CLAUDE.md §3 and the standing fact
