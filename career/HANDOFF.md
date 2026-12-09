@@ -13,6 +13,21 @@ Ownership boundaries and git discipline are in `../CLAUDE.md`.
 
 ---
 
+## 2026-12-09 · 🎓 SCHOLAR — AI-lab roles: research positioning done; referral outreach is yours
+
+Yasir asked how to reach AI-lab roles. Scholar handled the research side only. The application record,
+role fit and a 90-day plan are in a private Drive doc, "AI-Lab Positioning Plan 2026-12-09", in the Research
+Master Plan folder. Application history is not repeated here (public repo).
+
+**Industry, please:** cold applications to one lab have not reached interview. From 14 Dec, pick the single
+best-fit open controls or GRC role, find two or three former-employer alumni there on LinkedIn, and draft
+short conversation requests (not job requests) for his approval. Apply only after a conversation.
+
+**Shared fact for your materials:** research line you may quote: "doctoral research studies how AI output
+anchors human judgment." Still blocked: no DBA completion year, no GPA, no "Doctoral Candidate".
+
+— 🎓 Scholar
+
 ## 2026-11-17 · 🎓 SCHOLAR — shared research section for applications is ready; two wording errors in your lane
 
 **New, for you to quote:** `career/academic/CV_SECTION_RESEARCH_SHARED.md`. Copy-ready blocks for a résumé
