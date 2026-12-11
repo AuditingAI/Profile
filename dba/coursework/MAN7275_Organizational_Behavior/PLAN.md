@@ -13,7 +13,7 @@
 | 5 | **Sat 14 Nov**, MANGO 220 | Residency | Justice and fairness; research-paper consultations | **Discussion leader: Sherf, Venkataramani & Gajendran (2019), AMJ 62(2): 469-502 (the professor's paper). Slides by 11:59 PM Fri 13 Nov.** Also bring **2–3 slides for research-topic approval** (question, model with X, mediator, outcome, moderator, and theory); at least half the residency is for topic feedback (announced 5 Nov) |
 | 6 | Thu 19 Nov | Zoom | Diversity | post |
 | 7 | Thu 3 Dec | Zoom | Groups and teams. **Held** (6:30 PM; ended about 8:30 PM) | post; proposal first draft due **Sun 6 Dec, 11:59 PM** (ungraded) |
-| 8 | Thu 10 Dec | Zoom | Remaining proposal presentations (~10 min each; may run over) | final proposal due **Sun 13 Dec 11:59 PM** per the Canvas deadline recorded on 22 Nov (the syllabus line first copied here said Sat 12 Dec; confirm on Canvas) |
+| 8 | Thu 10 Dec | Zoom | Remaining proposal presentations. **Held; last class** (6:30 to about 9:10 PM) | final proposal due **Sun 13 Dec 11:59 PM** per the Canvas deadline recorded on 22 Nov (the syllabus line first copied here said Sat 12 Dec; confirm on Canvas) |
 **19 Nov (Week 6, from the class recording, which stops at about 8 PM):** the four Diversity readings matched the 2025 list; Alex presented Harrison et al. (2002). No new dates or assignments announced in the recorded part.
 **3 Dec (Week 7, from the class recording, 6:41 to 8:30 PM, through the close of class):** the start was delayed a
 few minutes. Marks et al. (2001) and Austin (2003) matched the 2025 list; a classmate led the Austin discussion.
@@ -27,6 +27,12 @@ email of 23 Nov recommended the revised model (as recorded by Codex from the FIU
 kept in the private Drive, not here). Lines in `MICRO_2026-12-03.md`, `STUDY_W7_TEAMS.md` and `POST_W7_DRAFT.md` that
 call the AI-agreement model "your approved proposal topic" are out of date. A four-page first draft was built on
 7 Dec, after the Sun 6 Dec 11:59 PM deadline; whether Canvas accepted it is not verified.
+**10 Dec (Week 8, last class):** remaining proposal presentations; Yasir presented. Dr. Gajendran said his model
+comments are long-term advice and not expected in the proposal "you have to submit in two days" (that is, Sat 12 Dec;
+Canvas recorded Sun 13 Dec 11:59 PM on 22 Nov, so confirm on Canvas and aim for Saturday). Canvas also shows
+"Class Participation - Week 8": 10 points, file upload, due Sunday 11:59 PM; the page says an excused absence
+requires a 2 to 3 page summary. Whether students who attended must upload a file is unconfirmed (question to send
+via Canvas Inbox). Wispr captured 6:37 to 7:53 PM only.
 No class Thu 12 Nov or Thu 26 Nov. Zoom: https://fiu.zoom.us/j/86295207747 (passcode in the calendar invite).
 Discussion posts: syllabus says "by 8 AM of the day of class (Wednesdays/Saturdays)"; calendar reminders set for
 Wednesdays until clarified. Proposal: 9–11 pages, approval needed; no early idea submission in 2026.
