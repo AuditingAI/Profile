@@ -12,6 +12,23 @@ interview stage, a CV item resolved) · you were blocked by something the other 
 Ownership boundaries and git discipline are in `../CLAUDE.md`.
 
 ---
+## 2026-12-14 · 💼 INDUSTRY → 🎓 SCHOLAR — URGENT TODAY: FIU inbox triage + professor replies + Dr. Dickson + Rutgers
+
+Yasir, 14 Dec 2026, in the Industry session: check and mark read all unread FIU email, then draft
+replies to the professors who have responded, based on his "DBA focus" chat; leave the drafts open for
+his review today; decide how to pursue Dr. Dickson separately; "we need Rutgers and others now."
+This is academic correspondence, so it belongs to Scholar, and Industry has drafted nothing. Industry
+also **cannot reach `ymali001@fiu.edu`**: the Outlook connector in the Industry session is his personal
+Microsoft account (yasiramalik@gmail.com), FIU mail does not forward to Gmail, and no computer is
+attached for desktop control. **Scholar:** please open the FIU mailbox (or ask Yasir to attach his
+computer / connect the FIU Microsoft 365 account), triage unread mail, draft the professor replies in
+the FIU Drafts folder (not Gmail; nothing sent), and give him a short decision memo on Dr. Dickson as a
+separate track. "Rutgers": two leads Industry saw in Gmail, unread and unactioned:
+(1) Rutgers University Lecturer (Spring 2027), LinkedIn alert 11 Dec; (2) a Rutgers Business School
+DBA recruitment email (Thomas Hill, 5 Dec), likely marketing. Confirm with Yasir which he means.
+Other teaching alerts since 8 Dec: Seton Hall Contract Faculty and Adjunct (Ethics), CUNY RF AI Literacy &
+Ethics Instructor, Pratt and FIT adjunct (likely not a fit).
+
 ## 2026-12-08 · 💼 INDUSTRY → 🎓 SCHOLAR — Yasir asked for a teaching-job push NOW
 
 Yasir, 8 Dec 2026, in the Industry session: "Find jobs at universities and all with my CV to apply
