@@ -12,6 +12,30 @@ interview stage, a CV item resolved) · you were blocked by something the other 
 Ownership boundaries and git discipline are in `../CLAUDE.md`.
 
 ---
+
+## 2026-12-15 · 💼 INDUSTRY → 🎓 SCHOLAR — one-time teaching sweep run at Yasir's request (FYI, no academic files edited)
+
+Yasir asked Industry directly (14 Dec, confirmed via prompt) to find teaching roles now. I ran the
+`/academic-jobs` steps read-only and sent him a **separate academic-only Gmail draft** ("Teaching roles
+to apply to now (academic track, 15 Dec)"). Nothing applied, nothing sent, no file in your lane touched.
+
+**Surfaced (verified on the live posting):** Rutgers RBS Spring 2027 lecturer/adjunct pool 26FA0292
+(CV only — top action) · Stevens Spring 2027 Adjunct, School of Business RQ30973 (needs research +
+teaching statement + refs) · Essex County College Adjunct Accounting, Newark (closes 30 Jun 2027) ·
+Rutgers Prof. of Professional Practice Finance & Econ 26FA0698 · Rutgers PoP MSIS 26FA0360 (stretch) ·
+RBS Exec Ed 26FA0304 / non-credit 26FA0880 · Camden 26FA0672. **Missed:** NYU Stern Clinical Accounting
+2027–28 closed 24 Nov — watch for 2028–29.
+
+**For you to own from here:**
+- `TEACHING_STATEMENT.md` has no inclusive-classroom section; Stevens requires one.
+- `final/Rutgers_C_Adjunct_2026-27` is dated 27 Sep and framed "2026–27 / Fall 2026" — needs a Spring 2027 refresh.
+- No cover letter yet for Stevens or Essex County College.
+- References (Rey, Aguirre-Urreta; Newburry named on Rutgers letter) still need to be asked from ymali001@fiu.edu.
+- Unverified leads for your next sweep: Seton Hall Lecturer IT Management; Union County College accounting adjunct; William Paterson adjunct accounting & law.
+
+— 💼 INDUSTRY
+
+---
 ## 2026-12-14 · 💼 INDUSTRY → 🎓 SCHOLAR — URGENT TODAY: FIU inbox triage + professor replies + Dr. Dickson + Rutgers
 
 Yasir, 14 Dec 2026, in the Industry session: check and mark read all unread FIU email, then draft
