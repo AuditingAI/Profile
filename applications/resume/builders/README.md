@@ -21,7 +21,7 @@ never hand-edit a PDF.
 | `google-core-ai-foundations-vp.html` | **`Yasir_Malik_Resume_Google_CoreAIFoundations_VP.pdf` — the plain executive cut.** Unbranded, Harvard ATS, one page, but set for a VP reader rather than a screener: 18.5pt name, a short Profile paragraph instead of a keyword block, a numbers-first **Selected Results** table, and two or three bullets per role with the older roles collapsed to a single line. Owner's preferred format for the Google Core AI Foundations application, 20 Sep 2026. | headless Chromium, below |
 | `gs-ia-head-innovation-vp.html` | **`Yasir_Malik_Resume_GS_IA_HeadInnovation_VP.pdf` — Goldman Sachs Internal Audit, Head of Innovation, NY.** Plain executive cut, unbranded (Goldman OBA disclosure). **The best-matched role on the board:** the posting asks for someone to define an audit AI roadmap, ship analytics products on it, and build the framework for auditing the firm's own AI — he did all three at Citi Internal Audit. Leads with that. Claims no R and no Snowflake, which the posting names and the record does not hold. Built 24 Sep 2026. | headless Chromium, below |
 
-| `TEMPLATE.html` | **The house template — every résumé from 7 Oct 2026 starts as a copy of this.** Signature header (Reference Mark, orange reference line, name, kicker, tagline, contact), then Profile, Selected Results, Experience, Earlier Career, Skills, Education. Spec: `../RESUME_FORMAT.md`. | copy, fill the slots, headless Chromium, below |
+| `TEMPLATE.html` | **The house template — every résumé from 7 Oct 2026 starts as a copy of this.** Audit Lens header (mark, navy reference line, name, kicker, tagline, one contact line with the 786 phone and github.com/MalikAI-786), then Profile, four Selected Results, Experience, Earlier Career, Skills, Education (DBA first: in progress, expected 2028 • GPA 3.8). Revised 15 Dec 2026 for hierarchy and spacing. Spec: `../RESUME_FORMAT.md`. | copy, fill the slots, headless Chromium, below |
 | `amex-audit-regreporting-director.html` | `Yasir_Malik_Resume_Amex_Audit_RegReporting.pdf` — American Express, Director-Audit, Regulatory Reporting SME (job 26014669). **First résumé on the house template.** Leads with the JPMorgan Capital Controller seat (Basel III reporting into FR Y-15, FFIEC 101, FR Y-14Q, Pillar 3) and the Citi regulatory-reporting audits; claims no FR Y-9C, Call Report, FR Y-11 or FR 2314, which the record does not hold. Built 7 Oct 2026. | headless Chromium, below |
 | `bankunited-data-ai-governance-manager.html` | `Yasir_Malik_Resume_BankUnited_DataAIGovernance.pdf` — BankUnited, Data Governance & AI Enablement Manager, Miami Lakes (req 5001192331206). House template. Leads with the Citi AI governance framework and review assistant, then the Citi GLEM governed-master-data record (promoted into Experience: it is the data-governance evidence), assessments and audits, consent order, FR 2900/TIC, Scrum Master. **The only résumé that says "Relocating to Miami, FL"** (owner, 12 Oct 2026). Claims no DCAM, DAMA-DMBOK, COBIT, Collibra, Alation, Informatica, Jira or Confluence: none is on the record. Built 12 Oct 2026. | headless Chromium, below |
 | `barclays-vp-audit-gib.html` | `Yasir_Malik_Resume_Barclays_VP_Audit_GIB.pdf` — Barclays, VP Audit – Global Investment Banking, New York (job 97938023136). The one résumé with the tagline, Profile, one Selected Results row and Skills tuned to the posting: audit reports, CIB product exposure, data analytics. Claims no loans, structured products, DCM/ECM, leveraged finance or M&A work, none of which is on the record. Built 14 Oct 2026. | headless Chromium, below |
@@ -140,11 +140,19 @@ string, the phone is present, and `\bOCC\b` matches zero times.
   institutions (Citi, JPMorgan Chase, Florida OFR) and let the dates on the
   experience entries speak. Employer-specific spans ("six years at JPMorgan")
   are fine. Purged repo-wide on 12 Sep; the verify step greps for it.
-- Phones are **+1 (305) 799-2443** and **+1 (786) 704-8536**; both go on every résumé (owner, 5 Nov 2026).
-- **DBA in progress.** State **no completion year and no GPA** until the FIU program office confirms
-  them: the record shows 3.81 and Summer 2028 against a claimed 3.87 and 2027, and the shared
-  research record (`dba/RESEARCH_RECORD.md`, Scholar lane) bars both. "Qualifying examination passed
-  Jul 2026" is confirmed and may be stated. Never "Dr. Malik".
+- **Phone: +1 (786) 704-8536 only** (owner, 15 Dec 2026). The 305 number is retired: do not print it on
+  any new or revised résumé or CV. Superseded: the 5 Nov 2026 "both phones" rule.
+- **Portfolio: github.com/MalikAI-786 only** (owner, 15 Dec 2026). No auditingai.github.io link.
+- **DBA (owner's choice "A", 15 Dec 2026, confirming 26 Nov 2026):** every new or revised résumé and CV
+  states **"Doctor of Business Administration (DBA), Florida International University — in progress,
+  expected 2028 • GPA 3.8"**. 2028 is an *expected* year, never a completion claim; **the GPA applies to
+  the DBA only** (no GPA on the MBA or B.Sc.). Never any other GPA figure or year.
+  "Qualifying examination passed Jul 2026" is confirmed and may be stated. Never "Dr. Malik".
+  Superseded: the earlier "no completion year and no GPA" rule.
+- **Lengths:** the industry résumé is one page; the academic CV is a separate two-page document.
+  Never attach both to one application.
+- **History:** builders and PDFs already assigned to an application keep the wording they shipped
+  with. Fix them only when the role is curated again; never swap in a generic file.
 - The IRB approval (IRB-25-0462) covers the **completed anchoring-bias
   qualifying research**, not the automation-bias dissertation, which is in
   development and not approved.

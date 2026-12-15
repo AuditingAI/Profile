@@ -32,6 +32,8 @@ Score 1–5 per the profile-page rubric. Same company + similar title across sou
 ### 4. Match to a resume package
 **Search Dropbox for `Application_Package` first** to get the live inventory, then map per the profile page's package table: company match first, then role family. No match → name the nearest package to adapt from the master resume.
 
+**Exact assignments stand.** A role that already has an assigned résumé keeps that exact file; never swap in the generic ATS résumé. When a new or revised résumé is needed, build it from `applications/resume/builders/TEMPLATE.html` per `applications/resume/RESUME_FORMAT.md` (owner's choice "A", 15 Dec 2026): one page; Education reads *DBA, FIU — in progress, expected 2028 • GPA 3.8* (expected year only; the GPA is the DBA's alone); phone +1 (786) 704-8536 only; portfolio github.com/MalikAI-786 only. If an older assigned PDF breaks one of these, flag it for correction when the role is next curated. The academic CV is a separate two-page document and never goes with an industry application.
+
 ### 5. Log to Notion
 Append ONE compact dated block to the Weekly Status Log: date, counts per source, top picks (title/company/score), recommended actions. Append-only — never restructure existing content.
 
