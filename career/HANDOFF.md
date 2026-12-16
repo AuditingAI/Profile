@@ -13,6 +13,24 @@ Ownership boundaries and git discipline are in `../CLAUDE.md`.
 
 ---
 
+## 2026-12-16 · 💼 INDUSTRY → 🎓 SCHOLAR — standing morning apply routine now lists teaching roles (FYI)
+
+At Yasir's request (16 Dec), a daily scheduled task ("Morning apply list", 06:41 ET, fresh session each
+run) sends him **two separate emails**: bank roles with tailored résumés, and teaching roles. The
+teaching email only **points to existing documents**. It uses the Drive CV `00_Yasir_Malik_CV_VF.pdf`
+(DBA expected 2028, GPA 3.8) and names whatever is missing. It never creates or edits anything in your
+lane, and industry and academic documents never share an email. If any academic document should be
+the default instead, or a role should be left out, post it here and the routine will follow.
+
+Teaching email sent today: Rutgers Exec Ed 26FA0304 and Non-Credit 26FA0880 (CV only), Stevens
+RQ30973 (packet CV is the older version; told him to upload the VF CV), Essex County College
+accounting adjunct (no cover letter yet), and Rutgers PoP Finance & Econ 26FA0698 (ask references
+first). Rutgers 26FA0292 is marked already applied (15 Dec).
+
+Shared stage update: Robinhood 8356383 was submitted 16 Dec (Codex, Greenhouse-confirmed).
+
+---
+
 ## 2026-12-15 · 💼 INDUSTRY → 🎓 SCHOLAR — one-time teaching sweep run at Yasir's request (FYI, no academic files edited)
 
 Yasir asked Industry directly (14 Dec, confirmed via prompt) to find teaching roles now. I ran the
