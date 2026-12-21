@@ -1,3 +1,6 @@
+> **Superseded 21 Dec 2026** by `AI_RUNBOOKS/AGENT_SKILLS/.agents/skills/onedrive-filing/TARGET_TREE.md`
+> and the `onedrive-filing` skill beside it. Kept for history.
+
 # FIU-DBA 7.10 — Folder Reorganization Blueprint
 **Target:** `C:\Users\yasir\OneDrive - Florida International University\FIU-DBA 7.10`
 **Principle:** nothing is deleted — unused files go to a quarantine folder you empty manually after 30 days.

@@ -190,6 +190,12 @@ into OneDrive: a README, a manifest (file, hash, destination), a runbook keyed t
 blocks, a status board and a done-note template. Claude writes it to the private Drive folder; Codex
 files it and keeps the status board current. The harness itself is private and never committed here.
 
+**The agent skills pack (from 21 Dec 2026).** [`AI_RUNBOOKS/AGENT_SKILLS/`](AI_RUNBOOKS/AGENT_SKILLS/README.md)
+holds `AGENTS.md` and three skills (`onedrive-filing`, `harness-run`, `scholar-sweep`) that Codex and
+Antigravity read natively. Codex installs the pack into the OneDrive root at the start of every harness.
+The OneDrive target layout is `AI_RUNBOOKS/AGENT_SKILLS/.agents/skills/onedrive-filing/TARGET_TREE.md`,
+which supersedes `FIU_Folder_Reorg_Blueprint.md`.
+
 ---
 
 ## 7 · Git discipline, non-negotiable
