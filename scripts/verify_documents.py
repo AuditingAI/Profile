@@ -241,6 +241,7 @@ HTML_OUTPUTS: dict[str, str] = {
     "nyl-ai-risk-governance-project-leader.html": "Yasir_Malik_Resume_NYL_AIRiskGovernance_ProjectLeader.pdf",
     "jpm-pb-wms-audit-manager-210775470.html": "Yasir_Malik_Resume_JPM_PB_WMS_AuditManager_210775470.pdf",
     "anthropic-dc-reporting-controls-lead.html": "Yasir_Malik_Resume_Anthropic_DC_ReportingControls_Lead.pdf",
+    "mastercard-business-risk-lead-vp-r296847.html": "Yasir_Malik_Resume_Mastercard_BusinessRiskLead_VP_R296847.pdf",
 }
 
 LEVELS = ("FAIL", "WARN")
