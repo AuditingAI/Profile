@@ -242,6 +242,7 @@ HTML_OUTPUTS: dict[str, str] = {
     "jpm-pb-wms-audit-manager-210775470.html": "Yasir_Malik_Resume_JPM_PB_WMS_AuditManager_210775470.pdf",
     "anthropic-dc-reporting-controls-lead.html": "Yasir_Malik_Resume_Anthropic_DC_ReportingControls_Lead.pdf",
     "mastercard-business-risk-lead-vp-r296847.html": "Yasir_Malik_Resume_Mastercard_BusinessRiskLead_VP_R296847.pdf",
+    "usbank-senior-audit-manager-erm-irra-2026-0019320.html": "Yasir_Malik_Resume_USBank_SeniorAuditManager_ERM_0019320.pdf",
 }
 
 LEVELS = ("FAIL", "WARN")
